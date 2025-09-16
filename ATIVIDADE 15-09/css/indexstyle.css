@@ -1,0 +1,39 @@
+body {
+    background-image:url('src/pessoas-no-estadio-de-futebol.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {  
+    text-align: center;
+
+}
+
+header h1{
+    font-size: 75px;
+    font-family: 'Lucida Sans';
+    text-shadow: 2px 2px 4px #e2e225;
+    color: green;
+}
+
+nav ul{
+    margin: 0%;
+    padding: 0%;
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 45px;
+    color: black;
+    font-family: 'Lucida Sans';
+}
+
+nav a:hover{
+    color: blue;
+}
+nav li{
+    margin: 30px;
+}
